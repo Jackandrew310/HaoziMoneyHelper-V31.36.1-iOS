@@ -1,6 +1,8 @@
 name: iOS Build & WebAssets CI
 
-on:/n  workflow_dispatch:/n
+on:
+  workflow_dispatch:
+
 permissions:
   contents: read
 
